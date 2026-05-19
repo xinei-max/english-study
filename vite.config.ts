@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: '/english-study/',
   plugins: [
     react(),
     tailwindcss(),
@@ -17,7 +18,8 @@ export default defineConfig({
         theme_color: '#3B6B9E',
         background_color: '#F5F6F8',
         display: 'standalone',
-        start_url: '/',
+        start_url: '/english-study/',
+        scope: '/english-study/',
         icons: [
           {
             src: 'favicon.svg',
