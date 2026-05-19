@@ -19,7 +19,7 @@ export default function DailyPlan({
   const totalPercent = totalTarget > 0 ? (totalDone / totalTarget) * 100 : 0
 
   return (
-    <Card hover>
+    <Card>
       <div className="flex items-center justify-between mb-3">
         <div>
           <h2 className="text-base font-semibold text-foreground">今日学习计划</h2>
@@ -31,7 +31,7 @@ export default function DailyPlan({
         </div>
       </div>
 
-      <Progress value={totalPercent} color="primary" className="mb-4" />
+      <Progress value={totalPercent} className="mb-4" />
 
       <div className="grid grid-cols-2 gap-3 mb-4">
         <div className="rounded-xl p-3.5" style={{ background: 'rgba(59,107,158,0.05)' }}>

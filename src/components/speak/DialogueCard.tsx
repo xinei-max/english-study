@@ -1,10 +1,6 @@
 import { useState } from 'react'
 import type { Dialogue, DialogueLine } from '../../data/dialogues'
 
-interface DialogueCardProps {
-  dialogue: Dialogue
-}
-
 function LineItem({ line, onPlay }: { line: DialogueLine; onPlay: (text: string) => void }) {
   const isSpeakerA = line.speaker === 'A'
 

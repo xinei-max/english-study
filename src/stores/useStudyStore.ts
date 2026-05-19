@@ -1,6 +1,5 @@
 import { create } from 'zustand'
 import type { DailyStats } from '../db/models'
-import { todayStr } from '../utils/date'
 
 interface StudyState {
   dailyStats: DailyStats | null
