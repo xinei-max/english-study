@@ -1,0 +1,1 @@
+{"name":"英语学习助手","short_name":"英语助手","description":"一站式英语学习工具，单词背诵、听力训练、口语练习、刷题语法","start_url":"/english-study/","display":"standalone","background_color":"#F5F6F8","theme_color":"#3B6B9E","lang":"en","scope":"/english-study/","icons":[{"src":"favicon.svg","sizes":"100x100","type":"image/svg+xml"}]}
